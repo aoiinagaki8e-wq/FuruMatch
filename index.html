@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FuruMatch</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f2eb;
+}
+
+header{
+    background:#7b5d42;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.container{
+    max-width:500px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+h2{
+    color:#7b5d42;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    background:#7b5d42;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5d4531;
+}
+
+#result{
+    display:none;
+    margin-top:30px;
+    border-top:2px solid #ddd;
+    padding-top:20px;
+}
+
+.card{
+    background:#fafafa;
+    border-radius:10px;
+    padding:15px;
+    margin-top:15px;
+    border:1px solid #ddd;
+}
+
+.price{
+    color:#d35400;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.shop{
+    color:#7b5d42;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+👕 FuruMatch
+</header>
+
+<div class="container">
+
+<h2>欲しい古着を投稿</h2>
+
+<label>ブランド</label>
+<input type="text" placeholder="例：Nike">
+
+<label>カテゴリ</label>
+<select>
+<option>Tシャツ</option>
+<option>パーカー</option>
+<option>デニム</option>
+<option>ジャケット</option>
+</select>
+
+<label>サイズ</label>
+<select>
+<option>S</option>
+<option selected>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<label>色</label>
+<input type="text" placeholder="例：黒">
+
+<label>予算</label>
+<input type="number" placeholder="5000">
+
+<label>その他希望</label>
+<textarea rows="3" placeholder="オーバーサイズ・90年代風など"></textarea>
+
+<button onclick="showResult()">
+投稿する
+</button>
+
+<div id="result">
+
+<h2>✅ 投稿完了！</h2>
+
+<p>あなたのリクエストを受け付けました。</p>
+
+<h3>古着屋からの提案（デモ）</h3>
+
+<div class="card">
+<div class="shop">Vintage Base</div>
+<p>👕 Nike ビッグシルエットTシャツ</p>
+<p>サイズ：M</p>
+<p>色：ブラック</p>
+<p>状態：A</p>
+<p class="price">¥4,500</p>
+</div>
+
+<div class="card">
+<div class="shop">Second Style</div>
+<p>👕 Champion Tシャツ</p>
+<p>サイズ：M</p>
+<p>色：ブラック</p>
+<p>状態：B+</p>
+<p class="price">¥3,800</p>
+</div>
+
+<p style="margin-top:20px;color:#888;">
+※現在はダーティープロトタイプのため、提案内容はサンプル表示です。
+</p>
+
+</div>
+
+</div>
+
+<script>
+function showResult(){
+document.getElementById("result").style.display="block";
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+}
+</script>
+
+</body>
+</html>
